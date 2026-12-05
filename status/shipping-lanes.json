@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "shipping-lanes",
+ "title": "Shipping lanes and regulations: traffic separation schemes, fairways, routes, areas to be avoided and the right whales' seasonal areas (NOAA Office of Coast Survey, from the ENCs)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T10:43:43Z",
+ "updated": "2026-12-05T10:43:43Z",
+ "hour": "2026-12-05T10:42:39Z",
+ "modelRun": null,
+ "source": "NOAA Office of Coast Survey (ENC)",
+ "hours": [
+  "2026-12-05T10:42:39Z"
+ ],
+ "files": {
+  "shipping-lanes.json": {
+   "bytes": 4224965,
+   "sha256": "9f795b5c240f427617a498a7034dcd4ce06983b6c3c325b07ecc1d762c4813f0"
+  }
+ },
+ "trees": {
+  "land/shipping-lanes": "190d5626c832"
+ }
+}
