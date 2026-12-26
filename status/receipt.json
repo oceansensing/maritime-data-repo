@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T10:45:00Z",
+ "mode": "full",
+ "fates": {
+  "shipping-lanes": "fresh",
+  "wind-leases": "fresh",
+  "wind-planning-areas": "fresh",
+  "wind-turbines": "fresh",
+  "submarine-cables": "fresh",
+  "pipelines": "fresh",
+  "platforms": "fresh",
+  "tidal-constants": "fresh",
+  "ports": "fresh",
+  "anchorages": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

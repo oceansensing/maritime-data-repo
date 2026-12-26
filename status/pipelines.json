@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "pipelines",
+ "title": "Oil and gas pipelines on the Gulf of America's outer continental shelf, every status (BSEE, BOEM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:45:00Z",
+ "began": "2026-12-26T10:43:53Z",
+ "updated": "2026-12-21T10:44:15Z",
+ "hour": "2026-12-21T10:43:04Z",
+ "modelRun": null,
+ "source": "BSEE, BOEM",
+ "hours": [
+  "2026-12-21T10:43:04Z"
+ ],
+ "files": {
+  "pipelines.json": {
+   "bytes": 18054709,
+   "sha256": "c9e5c61659e3871c3bc9836092894c34751d7fee87be920158708d77e8e5d3f5"
+  }
+ },
+ "trees": {
+  "land/pipelines": "2a31658a59b4"
+ }
+}

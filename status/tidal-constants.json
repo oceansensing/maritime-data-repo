@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "tidal-constants",
+ "title": "Tidal current stations: the tidal constants, reference stations and differences of NOAA's current predictions (NOAA CO-OPS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:45:00Z",
+ "began": "2026-12-26T10:44:00Z",
+ "updated": "2026-12-24T05:37:58Z",
+ "hour": "2026-12-24T05:13:56Z",
+ "modelRun": null,
+ "source": "NOAA CO-OPS",
+ "hours": [
+  "2026-12-24T05:13:56Z"
+ ],
+ "files": {
+  "tidal-constants.json": {
+   "bytes": 2394402,
+   "sha256": "d87662e1878657ae8739b6089ac645fecc69184fbdad07414a6bc7c58a30ffb8"
+  }
+ }
+}

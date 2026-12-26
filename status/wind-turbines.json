@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "wind-turbines",
+ "title": "Offshore wind turbines and substations (NOAA Office for Coastal Management, MarineCadastre.gov)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:45:00Z",
+ "began": "2026-12-26T10:43:53Z",
+ "updated": "2026-12-21T10:44:15Z",
+ "hour": "2025-12-02T15:39:17Z",
+ "modelRun": null,
+ "source": "NOAA Office for Coastal Management, MarineCadastre.gov",
+ "hours": [
+  "2025-12-02T15:39:17Z"
+ ],
+ "files": {
+  "wind-turbines.json": {
+   "bytes": 58901,
+   "sha256": "fd0142b00fce786b3e46157bd1fc4225289874ab615d94a2a4ba336d890db5f3"
+  }
+ },
+ "trees": {
+  "land/wind-turbines": "fc848a05b368"
+ }
+}

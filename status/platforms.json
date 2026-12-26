@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "platforms",
+ "title": "Oil and gas platforms standing on the Gulf of America's outer continental shelf (BSEE, BOEM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:45:00Z",
+ "began": "2026-12-26T10:44:43Z",
+ "updated": "2026-12-21T10:44:15Z",
+ "hour": "2026-12-21T10:44:02Z",
+ "modelRun": null,
+ "source": "BSEE, BOEM",
+ "hours": [
+  "2026-12-21T10:44:02Z"
+ ],
+ "files": {
+  "platforms.json": {
+   "bytes": 198224,
+   "sha256": "d320b6541eba183e7b11dc7b69af38ee76976eeb67e66186fb880d7e2a18dfcb"
+  }
+ },
+ "trees": {
+  "land/platforms": "5d0581e13a53"
+ }
+}
