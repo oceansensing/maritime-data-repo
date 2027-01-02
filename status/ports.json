@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "ports",
+ "title": "Ports of the world: kind, shelter, depths and services as NGA lists them, wrong points put right (NGA, World Port Index)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:44:40Z",
+ "began": "2027-01-02T10:44:02Z",
+ "updated": "2027-01-01T17:24:30Z",
+ "hour": "2026-11-05T00:00:00Z",
+ "modelRun": null,
+ "source": "NGA, World Port Index",
+ "hours": [
+  "2026-11-05T00:00:00Z"
+ ],
+ "files": {
+  "ports.json": {
+   "bytes": 2931468,
+   "sha256": "da046de2e39674e69c37a3276234fdb18b11c6c6a7c84f1268ac05ad24c959bd"
+  }
+ },
+ "trees": {
+  "land/ports": "04855d049b95"
+ }
+}

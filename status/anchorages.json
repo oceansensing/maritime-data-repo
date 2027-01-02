@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "anchorages",
+ "title": "Anchorages where a public authority publishes them, each with its rule (NOAA and USCG, CHS, Kystverket, Kartverket, Rijkswaterstaat, GBRMPA)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:44:40Z",
+ "began": "2027-01-02T10:44:23Z",
+ "updated": "2027-01-01T23:03:02Z",
+ "hour": "2027-01-01T23:02:02Z",
+ "modelRun": null,
+ "source": "NOAA, USCG; CHS; Kystverket; Kartverket; Rijkswaterstaat; GBRMPA",
+ "hours": [
+  "2027-01-01T23:02:02Z"
+ ],
+ "files": {
+  "anchorages.json": {
+   "bytes": 6306496,
+   "sha256": "5c1a8f3795f43907040413777c3769a2fe9569378523cf2ab6c7987af4540da3"
+  }
+ },
+ "trees": {
+  "land/anchorages": "f8f41a5a4d43"
+ }
+}

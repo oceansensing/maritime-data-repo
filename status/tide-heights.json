@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "tide-heights",
+ "title": "The tide at the world's gauges: the tidal constants its highs and lows are computed from, checked gauge by gauge (TICON-4, DGFI-TUM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:44:40Z",
+ "began": "2027-01-02T10:44:02Z",
+ "updated": "2026-12-30T10:49:59Z",
+ "hour": "2026-12-30T00:00:00Z",
+ "modelRun": null,
+ "source": "TICON-4, DGFI-TUM",
+ "hours": [
+  "2026-12-30T00:00:00Z"
+ ],
+ "files": {
+  "tide-heights.json": {
+   "bytes": 1034601,
+   "sha256": "4c50fd4375b30c53518f9286e5e353c0159db2158846bc9bd98fcde0ae325746"
+  }
+ }
+}
